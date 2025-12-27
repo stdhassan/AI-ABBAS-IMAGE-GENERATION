@@ -1,0 +1,7 @@
+{
+  "name": "Abbas AI - Image Generator",
+  "description": "An advanced AI-powered image generation platform specializing in educational infographics and creative visuals, powered by Gemini 3 Pro.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
